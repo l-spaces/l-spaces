@@ -12,7 +12,7 @@
 
 ## ✨ 欢迎来到我的 GitHub！
 
-我是一名专注于 **Java / Go / Rust/ Vue / uni-app** 的全栈开发者。  
+我是一名专注于 **Java / Go / Rust/ Vue / React** 的全栈开发者。  
 
 
 
